@@ -1,0 +1,32 @@
+[
+    {
+        "id": "ORD202509267968",
+        "customer": {
+            "name": "asd",
+            "email": "asd@asd.com",
+            "phone": "sdf",
+            "address": "sdf",
+            "city": "sdf",
+            "zip": "124"
+        },
+        "items": [
+            {
+                "product": {
+                    "id": 2,
+                    "name": "Denim High-Waist Jeans",
+                    "price": 49.99,
+                    "description": "Classic blue denim jeans with high waist and comfortable fit. Great for everyday wear.",
+                    "category": "bottoms",
+                    "image": "denim-jeans.jpg",
+                    "stock": 8,
+                    "timestamp": "2025-01-16 14:20:00"
+                },
+                "quantity": 5,
+                "subtotal": 249.95000000000002
+            }
+        ],
+        "total": 249.95000000000002,
+        "date": "2025-09-26 22:15:47",
+        "status": "pending"
+    }
+]
